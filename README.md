@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fahad 👋
 
-<!--
-**FahadAhmed-8/FahadAhmed-8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE (Data Science & Analytics) student at IIIT Nagpur, graduating in 2027.
+I build ML systems and full-stack apps.
 
-Here are some ideas to get you started:
+## Projects
+- [Falcon 9 Landing Predictor](https://github.com/FahadAhmed-8/falcon9-landing-predictor): ML pipeline with a Dash dashboard
+- [CodeClash](https://github.com/FahadAhmed-8/CodeClash): online judge with a Dockerized compiler and AI hints
+- [Calendly Clone](https://github.com/FahadAhmed-8/calendly-clone): scheduling app with double-booking prevention
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · C++ · SQL · JavaScript · TypeScript · scikit-learn · React · Node.js · Flask · Docker
+
+## Highlights
+- Codeforces Specialist (max 1491), CodeChef 3★, 500+ problems solved
+- Led TantraFiesta, IIIT Nagpur's tech fest: 150+ members, 2,500+ participants
+
+[Portfolio](https://fahadportfolio-omega.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/fahadwajidahmed)
